@@ -1,0 +1,6 @@
+{
+  "name": "Nova AI Assistant",
+  "description": "Premium mobile-inspired personal AI assistant with task tracking, activity feeds, and a beautiful streaming chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
